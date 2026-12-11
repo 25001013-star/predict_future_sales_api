@@ -108,7 +108,10 @@ El API no rechaza valores raros: los advierte en el log y responde igual.
 
 ## El archivo del modelo
 
-`models/pipeline_api.pkl` (8.5 MB) **se incluye en el repositorio**. Se generó desde el repo de investigación con:
+La web app que consume este API está en
+[predict_future_sales_webapp](https://github.com/25001013-star/predict_future_sales_webapp).
+
+`models/pipeline_api.pkl` (8.5 MB) **se incluye en el repositorio**. Se generó desde el [repo de investigación](https://github.com/25001013-star/fs-pd-predict-future-sales) con:
 
 ```bash
 python -m predict_future_sales.export_product --api-dir ../predict_future_sales_api --webapp-dir ../predict_future_sales_webapp
